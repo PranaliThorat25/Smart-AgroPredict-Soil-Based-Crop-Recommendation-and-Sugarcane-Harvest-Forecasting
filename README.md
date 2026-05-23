@@ -1,0 +1,2 @@
+# Smart-AgroPredict-Soil-Based-Crop-Recommendation-and-Sugarcane-Harvest-Forecasting
+AgroPredict is an AI-powered agriculture system that provides crop recommendations and sugarcane harvest forecasting using Machine Learning. It analyzes soil, weather, and crop data to support farmers with smart suggestions, disease monitoring, growth tracking, multilingual support, and a farmer-friendly web dashboard.
